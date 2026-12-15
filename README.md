@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1260-shift-2d-grid) |
 | [1672-richest-customer-wealth](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/3310-remove-methods-from-project) |
@@ -396,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
