@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1882-process-tasks-using-servers) |
 | [1920-build-array-from-permutation](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2029-stone-game-ix) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -428,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/0027-remove-element) |
 | [0202-happy-number](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/0283-move-zeroes) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/abhinavkjha369/Leetcode-Streak/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
